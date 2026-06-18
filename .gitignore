@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/webserver_config.py
+mlruns/
+*.csv
+churn_model.pkl
+mlflow.db
+*.pid
